@@ -120,7 +120,7 @@ tirar · depois você decide o que eu aplico?
 
 ## Fase 1 · Diagnóstico
 
-A IA lê o texto inteiro e varre as 24 categorias do catálogo (abaixo). Entrega:
+A IA lê o texto inteiro e varre as 24 categorias do catálogo (abaixo), mais as condicionais dos Blocos F e G quando o texto for daquele tipo. **"O texto inteiro" inclui os títulos, os sobretítulos, os intertítulos, as legendas, os rótulos de botão e as notas do apresentador.** É no título que o vício mais escapa: quem revisa lê o corpo com atenção e passa pelo título como se ele não fosse texto. Audite os títulos primeiro, numa lista à parte, antes do corpo. Entrega:
 
 1. **Tabela de 4 colunas:** Padrão (nº + nome) · Trecho exato do texto · Por que entrega IA · Gravidade.
 2. **Gravidade de 1 a 3:** 1 = leve (detalhe de estilo) · 2 = média (leitor atento percebe) · 3 = grave (qualquer leitor percebe que foi máquina).
@@ -408,6 +408,36 @@ Isso é sinal de máquina por um motivo simples: **humano que escreve pra colega
 5. **Glossário no fim** quando houver mais de 5 termos técnicos.
 
 **Erro oposto, também vale marcar:** explicar o óbvio pra quem é da área. Situar não é infantilizar — é dar o mínimo pra pessoa entrar. Se o documento é pra três especialistas do mesmo assunto, a dose cai.
+
+---
+
+## Bloco G · Condicional (só para peça visual: deck, slide, landing page, carrossel, painel)
+
+> ⚠️ **Padrão condicional.** Só vale quando o texto vira tela: apresentação, landing page, carrossel, post em imagem, painel. Nesses formatos o desenho do texto também entrega a máquina.
+
+### 26. O sobretítulo em cima de cada título (eyebrow)
+
+Uma linha curta em CAIXA ALTA, colorida e espaçada, em cima de todo título: "POR QUE AGORA", "O QUE JÁ FUNCIONA", "INVESTIMENTO", e logo abaixo o título de verdade. Em deck e landing page gerados por IA ele aparece em toda tela, sempre igual.
+
+**Por que entrega IA:** é o enfeite padrão dos modelos de página e de slide que treinaram a máquina. Ela o repete em cada bloco sem perguntar se ele diz alguma coisa. Na maioria das vezes ele só repete o título com outras palavras, ou rotula o óbvio ("INVESTIMENTO" em cima de uma tabela de preço). Quem vê um deck com sobretítulo em todas as telas reconhece o molde na hora.
+
+**Como consertar:**
+- tire o sobretítulo e deixe o título sozinho;
+- se o sobretítulo carregava uma informação que o título não tem, leve-a para dentro do título ("Investimento" vira o título da tela de preço);
+- se a peça precisa de navegação (em que parte da apresentação estou), use o número da tela no rodapé, não um rótulo em cima de cada título.
+
+**Gravidade:** 3 quando aparece em toda tela ou em todo bloco; 2 quando aparece em poucos.
+
+### 27. A capa que já explica tudo
+
+A primeira tela de uma proposta ou apresentação simples chega com sobretítulo, título longo, um parágrafo de subtítulo e uma imagem, tudo junto. A capa tenta fazer o trabalho das telas seguintes.
+
+**Por que entrega IA:** a máquina escreve toda tela como se fosse a única que o leitor vai ver, e enche a capa com o resumo da peça inteira.
+
+**Como consertar:**
+- na capa de uma proposta simples, fique com o título e, no máximo, uma linha;
+- o resto (o porquê, o que faz, o que custa) vai para as telas seguintes, que existem para isso;
+- data, versão e quem propõe cabem no rodapé.
 
 ---
 
