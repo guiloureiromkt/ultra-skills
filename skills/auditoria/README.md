@@ -1,4 +1,4 @@
-# Ultra-Auditoria · A Guilda · por Gui Loureiro
+# Auditoria de site · ultra:auditoria · por Gui Loureiro
 
 **Você acaba de ganhar um auditor de site que não tem dó.** Ele olha o seu site com os olhos do Google, com os olhos do ChatGPT e com os olhos de um revisor de código — e devolve uma nota, uma lista do que está errado e um plano na ordem certa. Depois ele conserta e roda de novo, até a nota subir.
 
@@ -6,18 +6,14 @@ Leia este arquivo antes de qualquer coisa. Em 10 minutos você está rodando a p
 
 ---
 
-## ⚠️ ANTES DE TUDO: esta skill é diferente das Forjas
+## ⚠️ ANTES DE TUDO: o que você precisa ter
 
-As Forjas funcionam em qualquer IA — Claude Projects, ChatGPT, o que você tiver. **Esta aqui não.**
+Ela roda um programa de verdade que sai buscando as suas páginas na internet, abre os arquivos, mede as imagens byte a byte e lê o seu código. Isso precisa de um computador e de duas coisas:
 
-Ela roda um programa de verdade que sai buscando as suas páginas na internet, abre os arquivos, mede as imagens byte a byte e lê o seu código. Isso precisa de um terminal.
+1. **Claude Code**, que pede um plano pago do Claude. Se você nunca usou, o [guia de instalação do zero](https://guiloureiro.com.br/arsenal/instalacao-do-zero/) explica passo a passo.
+2. **Node.js versão 18 ou mais nova**, que é gratuito.
 
-**Então ela exige duas coisas:**
-
-1. **Claude Code** instalado (o guia está em `01 · Comece Aqui` neste mesmo repositório).
-2. **Node.js versão 18 ou mais nova.**
-
-Se você tentar usar em Claude Projects ou no ChatGPT, a parte de conversa até funciona — mas o auditor não roda, e sem ele a skill vira palpite. E palpite é exatamente o que ela existe pra substituir.
+Numa conversa comum do Claude ou no ChatGPT, a parte de conversa até funciona, mas o auditor não roda. Sem ele a skill vira palpite, e palpite é exatamente o que ela existe pra substituir.
 
 **Como saber se você já tem Node.js:** abra o terminal e digite `node -v`. Se aparecer algo como `v20.11.0` ou maior, está pronto. Se disser que o comando não existe, instale em [nodejs.org](https://nodejs.org) (versão LTS, botão da esquerda, próximo-próximo-concluir).
 
@@ -27,7 +23,7 @@ Se você tentar usar em Claude Projects ou no ChatGPT, a parte de conversa até 
 
 | Arquivo | O que é |
 |---|---|
-| `LEIA-ME-PRIMEIRO.md` | este guia |
+| `README.md` | este guia |
 | `SKILL.md` | **o cérebro** — o roteiro de 6 fases que a IA segue pra auditar e corrigir |
 | `scripts/audit.mjs` | o auditor. É ele que mede, não a IA — por isso o resultado não muda de humor |
 | `scripts/smoke.mjs` | o teste do próprio auditor (rode uma vez, antes de tudo) |
@@ -40,39 +36,31 @@ Se você tentar usar em Claude Projects ou no ChatGPT, a parte de conversa até 
 | `references/review-de-codigo.md` | o checklist de código: segurança, acessibilidade, performance |
 | `references/cicatrizes-de-molde.md` | os bugs que já foram pro ar em sites reais — e como pegar cada um |
 
-**Instale os 12 juntos.** O `SKILL.md` sozinho não faz nada: ele passa o tempo todo mandando ler os outros.
+A instalação abaixo já traz os 12 juntos. O `SKILL.md` sozinho não faz nada: ele passa o tempo todo mandando ler os outros.
 
 ---
 
-## COMO INSTALAR (não precisa mexer em pasta nenhuma)
+## COMO INSTALAR
 
-**Baixe o `ultra-auditoria.zip` e deixe na sua pasta de Downloads.** Depois abra o Claude Code (aba **Code**) e mande a mensagem:
+Abra o terminal e cole as duas linhas, uma de cada vez:
 
-> *Instala pra mim a skill que está no `ultra-auditoria.zip` na minha pasta de Downloads, e depois roda o teste dela (`node scripts/smoke.mjs`).*
+```
+claude plugin marketplace add guiloureiromkt/ultra-skills
+```
 
-É isso. Ele descompacta, põe no lugar certo, roda o teste e te diz se ficou tudo bem. Você não precisa saber onde fica a pasta de skills nem abrir terminal.
+```
+claude plugin install ultra@ultra-skills
+```
 
-Se quiser, dá pra emendar tudo numa mensagem só:
+Depois, **feche e abra o Claude Code**. Se você já está dentro de uma sessão no terminal, os mesmos comandos funcionam na conversa, começando com `/plugin` no lugar de `claude plugin`.
 
-> *Instala a skill do `ultra-auditoria.zip` que está em Downloads e roda a auditoria completa no site www.meusite.com.br. A marca é Fulano Advocacia, o setor é advocacia trabalhista, e o código do site está na pasta X.*
+**Como saber que funcionou:** digite `/ultra:auditoria` na conversa. O comando aparece na lista. Junto vêm as outras skills do pacote `ultra`, que você usa se quiser.
 
-**Duas coisas que valem saber:**
+**O primeiro pedido pode ser este:**
 
-- **O teste (`smoke.mjs`) não é frescura.** Ele monta um site de mentira cheio de defeitos, audita e confere dezenas de propriedades (69 na versão atual). Tem que terminar em **`OK`**. Auditor quebrado não dá erro — ele dá **conforto falso**: diz que está tudo bem e você acredita. Cinco segundos ali valem mais que a auditoria inteira.
-- **A skill fica registrada de verdade na próxima vez que você abrir o Claude Code.** Na sessão em que você instalou, ele já consegue usar (lendo os arquivos direto), então não precisa parar nada no meio.
+> *Prova o auditor antes (roda o `smoke.mjs` dele). Depois roda a auditoria completa no site www.meusite.com.br. A marca é Fulano Advocacia, o setor é advocacia trabalhista, e o código do site está na pasta X.*
 
-<details>
-<summary><b>Se der algum problema — o jeito manual</b></summary>
-
-Uma skill é só uma **pasta** com um `SKILL.md` dentro. Instalar é copiar a pasta pro lugar certo:
-
-1. Descompacte o zip.
-2. Copie a pasta `ultra-auditoria` inteira pra dentro de:
-   - Windows: `C:\Users\SEU-USUARIO\.claude\skills\`
-   - Mac: `/Users/SEU-USUARIO/.claude/skills/`
-3. Tem que ficar `…\.claude\skills\ultra-auditoria\SKILL.md`. Se ficou `…\ultra-auditoria\ultra-auditoria\SKILL.md`, você copiou uma camada a mais — tire uma.
-4. Feche e abra o Claude Code.
-</details>
+O teste (`smoke.mjs`) não é frescura. Ele monta um site de mentira cheio de defeitos, audita e confere dezenas de propriedades (83 na versão atual). Tem que terminar em **`OK`**. Auditor quebrado não dá erro: ele diz que está tudo bem e você acredita.
 
 ---
 
@@ -201,4 +189,4 @@ Se não chegou, você acabou de achar o problema mais caro do seu site — e nen
 
 ---
 
-*Travou? Tira print e pergunta no grupo da Guilda. A sua dúvida provavelmente é a do amiguinho também.*
+*Travou? Abre um aviso na aba [Issues](https://github.com/guiloureiromkt/ultra-skills/issues) deste repositório e conta em que passo parou.*
