@@ -8,10 +8,11 @@ Leia este arquivo antes de qualquer coisa. Em 10 minutos você está rodando a p
 
 ## ⚠️ ANTES DE TUDO: o que você precisa ter
 
-Ela roda um programa de verdade que sai buscando as suas páginas na internet, abre os arquivos, mede as imagens byte a byte e lê o seu código. Isso precisa de um computador e de duas coisas:
+Ela roda um programa de verdade que sai buscando as suas páginas na internet, abre os arquivos, mede as imagens byte a byte e lê o seu código. Isso precisa de um computador e de três coisas:
 
-1. **Claude Code**, que pede um plano pago do Claude. Se você nunca usou, o [guia de instalação do zero](https://guiloureiro.com.br/arsenal/instalacao-do-zero/) explica passo a passo.
+1. **Claude Code**, que pede um plano pago do Claude. Se você nunca usou, o [guia de instalação do zero](https://guiloureiro.com.br/arsenal/instalacao-do-zero/) explica passo a passo, inclusive o Node.js e o Git.
 2. **Node.js versão 18 ou mais nova**, que é gratuito.
+3. **Git**, também gratuito. É ele que baixa a skill na instalação.
 
 Numa conversa comum do Claude ou no ChatGPT, a parte de conversa até funciona, mas o auditor não roda. Sem ele a skill vira palpite, e palpite é exatamente o que ela existe pra substituir.
 
