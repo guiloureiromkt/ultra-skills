@@ -1,6 +1,6 @@
 ---
 name: newsletter
-description: Motor de newsletter no LinkedIn — da fundação (nome, promessa, cadência) à edição de toda semana, com o passo-a-passo de criação na plataforma, checklist pré-publicação e rotina de crescimento. Use sempre que quiser criar uma newsletter no LinkedIn, escrever uma edição nova, definir nome/promessa/cadência, montar o calendário de edições, ou revisar uma edição antes de publicar. Gatilhos: "quero criar minha newsletter", "escreve a edição desta semana", "me guia na criação da newsletter no LinkedIn", "revisa essa edição", "minha newsletter parou de crescer". Skill-irmã do ultra:linkedin (LinkedIn Evolution) — se os 7 arquivos da Entrevista inicial existirem, ela os aproveita.
+description: Motor de newsletter no LinkedIn — da fundação (nome, promessa, cadência) à edição de toda semana, com o passo-a-passo de criação na plataforma, checklist pré-publicação e rotina de crescimento. Use sempre que quiser criar uma newsletter no LinkedIn, escrever uma edição nova, definir nome/promessa/cadência, montar o calendário de edições, ou revisar uma edição antes de publicar. Gatilhos: "quero criar minha newsletter", "escreve a edição desta semana", "me guia na criação da newsletter no LinkedIn", "revisa essa edição", "minha newsletter parou de crescer". Skill-irmã do ultra:linkedin (LinkedIn Evolution) — se os arquivos dela existirem (`meu-linkedin.md` e `meu-jeito.md`, ou os 7 da versão anterior), aproveita tudo.
 ---
 
 # Newsletter Evolution · Edição Gratuita
@@ -13,7 +13,7 @@ Este motor não escreve "uma newsletter genérica". Ele trabalha COM você: prim
 
 > 🎁 Presente da newsletter **Seguindo a Manada**, do Gui Loureiro. Atribuição leve no rodapé. Use à vontade.
 
-> **Casa com o `ultra:linkedin` (LinkedIn Evolution):** se você já fez a Entrevista inicial de lá (os 7 arquivos — voz, público, pilares, biografia), diga isso ao começar: a fundação daqui aproveita tudo e fica 3× mais rápida. Se não fez, este motor se vira sozinho — mas a dupla completa é mais forte.
+> **Casa com o `ultra:linkedin` (LinkedIn Evolution):** se você já usa a skill de lá, diga isso ao começar: a fundação daqui aproveita o que ela guardou (`meu-linkedin.md` e `meu-jeito.md`, ou os 7 arquivos da versão anterior) e não pergunta de novo. Se não usa, este motor se vira sozinho.
 
 ---
 
@@ -51,7 +51,7 @@ C) "Me guia no setup dentro do LinkedIn"
 Qual?
 ```
 
-**Regra dura:** edição sem fundação = conteúdo genérico. Se o usuário pedir uma edição sem ter a fundação (nem os 7 arquivos do LinkedIn Evolution), faça a Fundação primeiro — são ~40 minutos que pagam todas as semanas seguintes.
+**Regra dura:** edição sem fundação = conteúdo genérico. Se o usuário pedir uma edição sem ter a fundação (nem os arquivos do LinkedIn Evolution), faça a Fundação primeiro — são ~40 minutos que pagam todas as semanas seguintes.
 
 ---
 
@@ -61,7 +61,7 @@ Qual?
 
 1. **A promessa em 1 frase.** Complete: *"Toda [cadência], eu explico [o quê] pra [quem], em [tom]."* Teste: um desconhecido lê a frase e sabe se é pra ele? A promessa é o produto — o resto é embalagem.
 2. **O nome.** Curto (2-4 palavras) e **buscável** (o LinkedIn e o Google indexam o título). Nome-conceito ("Seguindo a Manada") constrói marca; nome-descritivo ("Direito pra quem empreende") converte assinante mais rápido no início. Sem subtítulo-explicador no nome — a explicação vai na descrição.
-3. **O público de UMA pessoa.** Cargo/situação + a dor em frase de 1ª pessoa (como no `04-audiencia.md` do LinkedIn Evolution, se existir).
+3. **O público de UMA pessoa.** Cargo/situação + a dor em frase de 1ª pessoa (como em "Quem quero alcançar" do `meu-jeito.md`, ou no `04-audiencia.md` da versão anterior, se existir).
 4. **A cadência que você SUSTENTA.** Semanal ou quinzenal — dados de 2026: mensal perde tração e assinante; diária cansa e gera descadastro. Regra: prometa o degrau ABAIXO do que você acha que aguenta. Cadência quebrada mata newsletter mais que texto ruim.
 5. **Os blocos fixos da edição.** 3 a 5 seções que se repetem toda edição (ex.: a explicação da semana · o dado pra guardar · a resposta a uma pergunta de leitor · o convite). Bloco fixo = leitor sabe o que esperar = hábito.
 6. **O CTA-padrão.** Toda edição termina levando pra UM lugar (site, agenda, WhatsApp, DM). Dentro da newsletter, link não é penalizado — mas 1 destino por edição, senão nenhum funciona.
@@ -72,7 +72,7 @@ Qual?
 
 # PASSO 2 · SETUP NA PLATAFORMA (o passo-a-passo dentro do LinkedIn)
 
-**Pré-requisito (2026):** mínimo de **150 seguidores/conexões** e conta em dia com as políticas da comunidade.
+**Quem pode criar:** qualquer pessoa com perfil no LinkedIn. **Página de empresa** passa por avaliação: mais de 150 seguidores, 30 dias no ar, conteúdo próprio recente e conta em dia ([ajuda do LinkedIn](https://www.linkedin.com/help/linkedin/answer/a591266), conferida em 28/12/2026).
 
 1. **Perfil ou página?** Newsletter de **perfil pessoal** cresce mais rápido: herda sua rede e o algoritmo favorece voz individual sobre voz de marca. Página de empresa (company page) é jogada de longo prazo institucional. Pra profissional/autoridade pessoal: **perfil**. (Dá pra ter as duas, mas comece por uma.)
 2. No feed, clique em **"Escrever artigo"** → no editor, abra o menu **"Gerenciar"** (canto superior) → **"Criar newsletter"**.
@@ -108,7 +108,7 @@ Qual?
 - **Subtítulo diz o conteúdo**, não faz mistério ("Quanto custa registrar a marca" > "A surpresa que ninguém espera").
 - **Dado com fonte e data.** Número sem fonte → marque "não verificado" e deixe o usuário decidir.
 - **Depois de publicar, compartilhe a edição como post no feed** (compartilhamento nativo — sem penalidade de link) com um gancho próprio, e responda os comentários na primeira hora e meia.
-- **Voz:** se os arquivos do LinkedIn Evolution existirem, escreva com `02-voz.md` aberto. Rode o **Humanizer** de lá antes de entregar. Sem ele, aplique o mínimo: zero "não é só X, é Y" · zero travessão decorativo em série · zero "no final do dia" · zero conclusão genérica de futuro promissor · corte toda linha sem dado, caso ou opinião.
+- **Voz:** se os arquivos do LinkedIn Evolution existirem, escreva com o `meu-jeito.md` aberto (ou o `02-voz.md`, da versão anterior). Rode o **Humanizer** (`ultra:humanizer`) antes de entregar. Sem ele, aplique o mínimo: zero "não é só X, é Y" · zero travessão decorativo em série · zero "no final do dia" · zero conclusão genérica de futuro promissor · corte toda linha sem dado, caso ou opinião.
 
 **Checklist pré-publicação (10 itens — falhou em 2+, volta):**
 1. A promessa da Fundação foi cumprida NESTA edição?
@@ -126,7 +126,7 @@ Qual?
 
 # PASSO 4 · CRESCIMENTO (rotina mensal · 15 min)
 
-**As métricas que importam (o LinkedIn mostra no painel da newsletter):** inscritos novos no mês · visualizações por edição (e a tendência) · engajamento (comentários > curtidas — comentário vale ~15× mais pro algoritmo em 2026) · cliques no CTA (meça no destino: o site recebeu?).
+**As métricas que importam (o LinkedIn mostra no painel da newsletter):** inscritos novos no mês · visualizações por edição (e a tendência) · engajamento (olhe primeiro os comentários, que mostram conversa; o LinkedIn não publica quanto cada reação pesa) · cliques no CTA (meça no destino: o site recebeu?).
 
 **Os 4 movimentos que crescem a lista:**
 1. **Crescer seguidores = crescer newsletter** (o convite automático faz o resto). Seu conteúdo de feed é o topo do funil da newsletter.
@@ -138,4 +138,4 @@ Qual?
 
 ---
 
-*Newsletter Evolution · Edição Gratuita · **v1 — agosto/2026** (requisito de 150 seguidores, convite automático a seguidor novo, capa 1920×1080 + logo 300×300, cadência semanal/quinzenal, indexação Google/IA). Motor feito por Gui Loureiro · curado por IA. Skill-irmã do **LinkedIn Evolution** (`ultra:linkedin`). Veio da newsletter **Seguindo a Manada**, do Gui Loureiro.*
+*Newsletter Evolution · Edição Gratuita · **v1 — agosto/2026** (regra de criação conferida em dezembro/2026, convite automático a seguidor novo, capa 1920×1080 + logo 300×300, cadência semanal/quinzenal, indexação Google/IA). Motor feito por Gui Loureiro · curado por IA. Skill-irmã do **LinkedIn Evolution** (`ultra:linkedin`). Veio da newsletter **Seguindo a Manada**, do Gui Loureiro.*

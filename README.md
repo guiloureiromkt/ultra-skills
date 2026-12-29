@@ -49,7 +49,7 @@ E tem uma regra que atravessa tudo: **o que não deu pra medir vira "não medido
 
 ## As outras três
 
-Estas não têm nada a ver com site. São as que eu uso todo dia e que funcionam para qualquer pessoa — inclusive fora do Claude Code: cada uma é um arquivo autossuficiente que também roda em Claude Projects ou ChatGPT, se for o seu caso.
+Estas não têm nada a ver com site. São as que eu uso todo dia e que funcionam para qualquer pessoa — inclusive fora do Claude Code: o `SKILL.md` de cada uma funciona sozinho e também roda no aplicativo do Claude.
 
 ### ✍️ `ultra:humanizer` — tira a cara de IA do texto
 
@@ -61,11 +61,11 @@ Não reescreve por cima da sua voz. Ele mostra o que encontrou, explica a regra,
 
 ### 💼 `ultra:linkedin` — motor de conteúdo com a sua voz, não a minha
 
-Começa entrevistando você para calibrar voz, público e território — depois escreve dentro disso. A calibração é sua; a skill só carrega o método.
+Arruma o seu perfil, monta uma rotina que cabe no seu tempo e escreve os posts do seu jeito. Na primeira conversa você já sai com texto pronto para usar. Ele guarda o combinado, e na volta você continua de onde parou.
 
 ### 🔍 `ultra:diagnostico` — o negócio em 6 dimensões
 
-Diagnóstico estruturado em seis dimensões, do jeito que eu faço em consultoria. Serve para qualquer negócio, de qualquer setor e tamanho. Sai um retrato com prioridades, não uma lista de boas intenções.
+Você conta o que está acontecendo no negócio e recebe a causa mais provável, um teste para começar em até dois dias e o número que vai dizer se deu certo. Na volta, ele pergunta o resultado e propõe o próximo teste. Serve para o seu negócio ou para o de um cliente.
 
 ---
 
