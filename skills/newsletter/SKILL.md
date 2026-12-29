@@ -72,7 +72,7 @@ Qual?
 
 # PASSO 2 · SETUP NA PLATAFORMA (o passo-a-passo dentro do LinkedIn)
 
-**Pré-requisito (2026):** mínimo de **150 seguidores/conexões** e conta em dia com as políticas da comunidade.
+**Quem pode criar:** qualquer pessoa com perfil no LinkedIn. **Página de empresa** passa por avaliação: mais de 150 seguidores, 30 dias no ar, conteúdo próprio recente e conta em dia ([ajuda do LinkedIn](https://www.linkedin.com/help/linkedin/answer/a591266), conferida em 28/12/2026).
 
 1. **Perfil ou página?** Newsletter de **perfil pessoal** cresce mais rápido: herda sua rede e o algoritmo favorece voz individual sobre voz de marca. Página de empresa (company page) é jogada de longo prazo institucional. Pra profissional/autoridade pessoal: **perfil**. (Dá pra ter as duas, mas comece por uma.)
 2. No feed, clique em **"Escrever artigo"** → no editor, abra o menu **"Gerenciar"** (canto superior) → **"Criar newsletter"**.
@@ -126,7 +126,7 @@ Qual?
 
 # PASSO 4 · CRESCIMENTO (rotina mensal · 15 min)
 
-**As métricas que importam (o LinkedIn mostra no painel da newsletter):** inscritos novos no mês · visualizações por edição (e a tendência) · engajamento (comentários > curtidas — comentário vale ~15× mais pro algoritmo em 2026) · cliques no CTA (meça no destino: o site recebeu?).
+**As métricas que importam (o LinkedIn mostra no painel da newsletter):** inscritos novos no mês · visualizações por edição (e a tendência) · engajamento (olhe primeiro os comentários, que mostram conversa; o LinkedIn não publica quanto cada reação pesa) · cliques no CTA (meça no destino: o site recebeu?).
 
 **Os 4 movimentos que crescem a lista:**
 1. **Crescer seguidores = crescer newsletter** (o convite automático faz o resto). Seu conteúdo de feed é o topo do funil da newsletter.
@@ -138,4 +138,4 @@ Qual?
 
 ---
 
-*Newsletter Evolution · Edição Gratuita · **v1 — agosto/2026** (requisito de 150 seguidores, convite automático a seguidor novo, capa 1920×1080 + logo 300×300, cadência semanal/quinzenal, indexação Google/IA). Motor feito por Gui Loureiro · curado por IA. Skill-irmã do **LinkedIn Evolution** (`ultra:linkedin`). Veio da newsletter **Seguindo a Manada**, do Gui Loureiro.*
+*Newsletter Evolution · Edição Gratuita · **v1 — agosto/2026** (regra de criação conferida em dezembro/2026, convite automático a seguidor novo, capa 1920×1080 + logo 300×300, cadência semanal/quinzenal, indexação Google/IA). Motor feito por Gui Loureiro · curado por IA. Skill-irmã do **LinkedIn Evolution** (`ultra:linkedin`). Veio da newsletter **Seguindo a Manada**, do Gui Loureiro.*

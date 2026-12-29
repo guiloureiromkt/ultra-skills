@@ -49,7 +49,7 @@ E tem uma regra que atravessa tudo: **o que não deu pra medir vira "não medido
 
 ## As outras três
 
-Estas não têm nada a ver com site. São as que eu uso todo dia e que funcionam para qualquer pessoa — inclusive fora do Claude Code: cada uma é um arquivo só, que também funciona no aplicativo do Claude.
+Estas não têm nada a ver com site. São as que eu uso todo dia e que funcionam para qualquer pessoa — inclusive fora do Claude Code: o `SKILL.md` de cada uma funciona sozinho e também roda no aplicativo do Claude.
 
 ### ✍️ `ultra:humanizer` — tira a cara de IA do texto
 
@@ -61,7 +61,7 @@ Não reescreve por cima da sua voz. Ele mostra o que encontrou, explica a regra,
 
 ### 💼 `ultra:linkedin` — motor de conteúdo com a sua voz, não a minha
 
-Arruma o seu perfil, monta uma rotina que cabe no seu tempo e escreve os posts do seu jeito. Na primeira conversa você já sai com texto pronto para usar. O combinado fica guardado num arquivo seu, e na volta você continua de onde parou.
+Arruma o seu perfil, monta uma rotina que cabe no seu tempo e escreve os posts do seu jeito. Na primeira conversa você já sai com texto pronto para usar. Ele guarda o combinado, e na volta você continua de onde parou.
 
 ### 🔍 `ultra:diagnostico` — o negócio em 6 dimensões
 
